@@ -24,15 +24,11 @@
 | 香材库 | 4 份 | `materials/materials-*.md`（本草／香乘卷1-10／陈氏香谱／洪刍香谱） |
 | **炮制修制** | **29 味** | `processing/paozhi-five-books.md` |
 | 香方实际处理 | 全库归纳 | `processing/formula-actual-processing.md` |
-| 合香制作大全 | 104 条 | `formulas/modern-hexiang-daquan.md` |
-| 线香现代适配 | 10 条 | `formulas/line-incense-adaptation.md` |
 | **换算依据** | 历代度量衡表 | `reference/unit-conversion-basis.md` |
 | **品类百科（知识手册）** | 5 大品类 × 三件套 | `reference/knowledge/` |
 | **文化故事卡** | 50 张（C01–C50） | `reference/knowledge/story-*.md` |
 | **知识卡输出规范** | **16 模块 v4.1** | `reference/knowledge-card-spec.md` |
 | **能力卡** | **35 张**（含 `getting-started` 首次接触引导） | `references/capabilities/` |
-| **知识卡（面向用户成品）** | **655 张**（16 模块 v4.1 精修） | 库内 `05_知识卡\批量_16模块精修\`；离线系统内嵌 623 张 |
-| **离线系统** | **21 个模块** 单文件 HTML | `系统.html`（约 3.6 MB，零外链） |
 
 ## 来源文献
 
