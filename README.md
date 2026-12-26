@@ -75,3 +75,11 @@ documented in `resources/formulas/fangpu/fangpu-schema.md`.
 HaoXuan (浩玄) — primary maintainer. Issues and corrections with
 source citations are welcome; variant readings are kept side by side
 rather than overwritten.
+
+## Search the dataset
+
+```bash
+python3 tools/search.py 沉香 --safe-only   # formulas containing agarwood, safe only
+python3 tools/search.py --name 鹅梨         # by formula name or alias
+python3 tools/search.py --dynasty 宋        # by dynasty
+```
