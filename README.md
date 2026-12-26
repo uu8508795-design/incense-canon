@@ -83,3 +83,4 @@ python3 tools/search.py 沉香 --safe-only   # formulas containing agarwood, saf
 python3 tools/search.py --name 鹅梨         # by formula name or alias
 python3 tools/search.py --dynasty 宋        # by dynasty
 ```
+> ⚠️ Historical reference only, not medical advice. See [DISCLAIMER.md](DISCLAIMER.md).

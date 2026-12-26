@@ -95,3 +95,4 @@ gufa-xiangxue/resources/reference/user-notes.md
 ## 版本
 
 **v3.2.1**（2026-10-24）· 由仓颉工具链编译 · 许可证见同目录 `LICENSE`
+> ⚠️ 仅作历史文献参考，不是医疗建议。见 [DISCLAIMER.md](DISCLAIMER.md) 免责声明。
