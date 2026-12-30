@@ -72,7 +72,7 @@ WorkBuddy、Claude Code 等其他工具同理：把上面话术里的工具名�
 | 按安全分级 | safe 1019 · restricted 92 · banned 67 |
 | 带原文 | 1178 方全部带原文（其中 4 条为方法条目，无香材表） |
 
-每次推送都会自动校验数据计数（`tools/validate.py`）。引用本数据集见 `CITATION.cff`。
+数据计数由 `tools/validate.py` 校验，改数据后跑一遍。引用本数据集见 `CITATION.cff`。
 查方：`python3 tools/search.py 沉香 --safe-only`，按原文查：`python3 tools/search.py --text 鹅梨`。
 
 ## 让它更懂你：自定义区

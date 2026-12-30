@@ -2,7 +2,7 @@
 
 ## Unreleased
 - Dataset statistics in both READMEs (dynasty / source book / safety grade).
-- `tools/validate.py` + GitHub Actions: counts, required fields and safety totals checked on every push.
+- `tools/validate.py`: counts, required fields and safety totals verified locally.
 - Search CLI: `--text` searches the original classical text (the old `--name 鹅梨` README example matched nothing; fixed).
 - `CITATION.cff` for citing the dataset.
 
