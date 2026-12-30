@@ -37,7 +37,7 @@ force-converted.
 | By safety grade | safe 1,019 · restricted 92 · banned 67 |
 | Original classical text | all 1,178 formulas carry it (4 are method-only entries with no ingredient list) |
 
-Counts are verified by `tools/validate.py`; run it after any data change.
+Counts are checked on every push by `tools/validate.py` in GitHub Actions.
 To cite this dataset, see `CITATION.cff`.
 
 ## Why this exists
