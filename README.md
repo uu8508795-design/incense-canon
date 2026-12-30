@@ -27,6 +27,19 @@ dynasty-specific metrology (e.g. Song 1 liang = 40g, Ming 1 liang =
 36.9g); vague measures ("a pinch", "one coin-scrape") are never
 force-converted.
 
+
+## Dataset at a glance
+
+| Breakdown | Counts |
+|---|---|
+| By dynasty | Ming 619 · Song 527 · unattributed 32 |
+| By source book | 《香乘》566 · 《陈氏香谱》430 · 《遵生八笺》53 · 洪刍《香谱》50 · 《居家必用事类全集》36 · others 43 |
+| By safety grade | safe 1,019 · restricted 92 · banned 67 |
+| Original classical text | all 1,178 formulas carry it (4 are method-only entries with no ingredient list) |
+
+Counts are checked on every push by `tools/validate.py` (GitHub Actions).
+To cite this dataset, see `CITATION.cff`.
+
 ## Why this exists
 
 Classical incense knowledge survives mostly as unstructured scans and
@@ -80,7 +93,8 @@ rather than overwritten.
 
 ```bash
 python3 tools/search.py 沉香 --safe-only   # formulas containing agarwood, safe only
-python3 tools/search.py --name 鹅梨         # by formula name or alias
+python3 tools/search.py --name 印香         # by formula name or alias
+python3 tools/search.py --text 鹅梨         # search original classical text
 python3 tools/search.py --dynasty 宋        # by dynasty
 ```
 > ⚠️ Historical reference only, not medical advice. See [DISCLAIMER.md](DISCLAIMER.md).

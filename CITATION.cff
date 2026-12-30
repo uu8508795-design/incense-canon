@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "incense-canon — The Incense Canon: Classical Chinese Incense Formulas, Structured"
+type: dataset
+authors:
+  - name: "HaoXuan (浩玄)"
+version: "3.2.1"
+date-released: "2026-12-27"
+license: MIT
+repository-code: "https://github.com/uu8508795-design/incense-canon"
+abstract: "1,178 classical Chinese incense formulas structured from public-domain treatises, with original texts, ingredient entities, dynasty-aware unit conversions, processing notes, and safety grading."
+keywords:
+  - incense
+  - hexiang
+  - chinese-classics
+  - dataset
+  - agent-skill
